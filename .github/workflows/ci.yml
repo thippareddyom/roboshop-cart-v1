@@ -4,3 +4,5 @@ on:
 jobs:
   call-common:
     uses: thippareddyom/github-actions-reusable/.github/workflows/ci.yml@main
+    with:
+      component_name: cart
