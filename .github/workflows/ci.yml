@@ -1,22 +1,6 @@
-name: cart ci
+name: new cart ci
 on:
-  workflow_dispatch
+  [workflow_dispatch]
 jobs:
-  Build:
-    runs-on: self-hosted
-    steps:
-      - name: checkout repo code
-        uses: actions/checkout@v4
-      - run: echo build
-  Test:
-    runs-on: self-hosted
-    steps:
-      - name: checkout repo code
-        uses: actions/checkout@v4
-      - run: echo test
-  Deploy:
-    runs-on: slef-hosted
-    steps:
-      - name: checkout repo code
-        uses: actions/checkout@v4
-      - run: echo deploy
+  call-common:
+    uses: thippareddyom/github-actions-reusable/.github/workflows/ci.yml@main
