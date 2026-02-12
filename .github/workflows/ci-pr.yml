@@ -1,0 +1,10 @@
+name: CI - PR
+on:
+  push:
+    paths:
+      - "*"
+jobs:
+  call-common:
+    uses: thippareddyom/github-actions-reusable/.github/workflows/ci-pr.yml@main
+    with:
+      component_name: cart

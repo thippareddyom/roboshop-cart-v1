@@ -1,0 +1,11 @@
+name: new cart ci
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+jobs:
+  call-common:
+    uses: thippareddyom/github-actions-reusable/.github/workflows/ci-main.yml@main
+    with:
+      component_name: cart

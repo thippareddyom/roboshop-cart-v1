@@ -1,0 +1,10 @@
+name: CI - Dev branch
+on:
+  push:
+    branches:
+      - "!main"
+jobs:
+  call-common:
+    uses: thippareddyom/github-actions-reusable/.github/workflows/ci-dev-br.yml@main
+    with:
+      component_name: cart
